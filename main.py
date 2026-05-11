@@ -53,7 +53,7 @@ KD：
             print(stock, "no data")
 
 
-schedule.every().day.at("08:30").do(run_stock_check)
+schedule.every().day.at("00:30").do(run_stock_check)
 
 if __name__ == "__main__":
     run_stock_check()
