@@ -53,12 +53,12 @@ KD：
             print(stock, "no data")
 
 
-schedule.every().day.at("00:30").do(run_stock_check)
+schedule.every().day.at("00:40").do(run_stock_check)
 
 if __name__ == "__main__":
     run_stock_check()
 
-    print("⏰ 定時排程啟動，每天 08:30 自動分析...")
+    print("⏰ 定時排程啟動，每天 08:40 自動分析...")
     while True:
         schedule.run_pending()
         time.sleep(60)
